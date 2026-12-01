@@ -38,7 +38,7 @@ jobs:
           TIKU_MODEL: ${{ secrets.TIKU_MODEL }}
           NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
         run: |
-                    cat > config.ini <<EOF
+          cat > config.ini <<EOF
           [tiku]
           provider=AI
           endpoint=$TIKU_ENDPOINT
@@ -52,7 +52,7 @@ jobs:
           true_list=正确,对,√,是
           false_list=错误,错,×,否,不对,不正确
           EOF
-          
+
       - name: 6. 开始刷课
         env:
           CHAOXING_USERNAME: ${{ secrets.CHAOXING_USERNAME }}
@@ -63,7 +63,7 @@ jobs:
           -u "$CHAOXING_USERNAME"
           -p "$CHAOXING_PASSWORD"
           -l "$CHAOXING_COURSE_LIST"
-          -s 1
+          -s 2
           -j 2
 
       - name: 7. 上传日志（失败也上传）
