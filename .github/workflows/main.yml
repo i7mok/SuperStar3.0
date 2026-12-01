@@ -40,7 +40,7 @@ jobs:
         run: |
           cat > config.ini <<EOF
           [tiku]
-          provider=AI
+          provider=SiliconFlow
           endpoint=$TIKU_ENDPOINT
           key=$TIKU_KEY
           model=$TIKU_MODEL
@@ -63,7 +63,7 @@ jobs:
           -u "$CHAOXING_USERNAME"
           -p "$CHAOXING_PASSWORD"
           -l "$CHAOXING_COURSE_LIST"
-          -s 2
+          -s 1
           -j 2
 
       - name: 7. 上传日志（失败也上传）
