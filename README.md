@@ -433,8 +433,3 @@ docker run -d --name superstar -v /你的目录:/config superstar
 
 即可获得没有时长限制的常驻运行。镜像默认以 `-c /config/config.ini` 启动，所以 `config.ini` 的 `[common]` 段账号密码必须填对，题库配置写 `[tiku]` 段即可。
 
-## 赞助
-
-> 如果觉着代码对你有帮助，可以赞赏一下开发者：
-
-![截图](/images/reward.jpg)
